@@ -1,0 +1,26 @@
+{
+  "name": "com.unitycoder.outline",
+  "version": "1.0.2",
+  "displayName": "UnityCoder Outline",
+  "description": "Runtime mesh selection and HDR screen-space outlines for URP Render Graph.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "17.7.0"
+  },
+  "samples": [
+    {
+      "displayName": "Mouse Hover and Selection",
+      "description": "Mouse hover and independent selection channels.",
+      "path": "Samples~/HoverDemo"
+    }
+  ],
+  "documentationUrl": "https://github.com/unitycoder/com.unitycoder.outline#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/unitycoder/com.unitycoder.outline.git"
+  },
+  "author": {
+    "name": "UnityCoder",
+    "url": "https://github.com/unitycoder"
+  }
+}

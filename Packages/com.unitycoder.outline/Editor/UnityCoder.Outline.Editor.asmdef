@@ -1,0 +1,7 @@
+{
+  "name": "UnityCoder.Outline.Editor",
+  "rootNamespace": "UnityCoder.Outline.Editor",
+  "references": ["UnityCoder.Outline", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

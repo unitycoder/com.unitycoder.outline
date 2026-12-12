@@ -1,0 +1,6 @@
+{
+  "name": "UnityCoder.Outline",
+  "rootNamespace": "UnityCoder.Outline",
+  "references": ["Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"],
+  "autoReferenced": true
+}
