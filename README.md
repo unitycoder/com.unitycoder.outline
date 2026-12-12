@@ -1,5 +1,7 @@
 # UnityCoder Outline
 
+<img width="1023" height="668" alt="image" src="https://github.com/user-attachments/assets/bb7e8b25-4c2d-4045-a3ad-1a8d2582a4c2" />
+
 Mesh selection, highlighting and HDR screen-space outlines for Unity 6.7+ and the Universal Render Pipeline (URP). Useful for games, mouse-over effects, object selection, CAD and visualization tools, and VR interactions.
 
 Uses Render Graph and mesh silhouette masks without modifying source meshes or materials, duplicating GameObjects, or requiring dedicated layers.
